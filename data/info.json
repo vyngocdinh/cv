@@ -1,0 +1,39 @@
+{
+    "name": "Vy Ngọc Định",
+    "title": "Quality Control PQC",
+    "intro": "Xin chào! Tôi là một người công nhân bình thường với hơn 1 năm kinh nghiệm ở phòng Quality Control vị trí PQC. Tôi đam mê kiểm xoát chất lượng những sản phẩm tốt và hiệu suất cao.",
+    "skills": ["Java", "HTML/CSS", "PHP", "Tin học văn phòng"],
+    "experience": [
+        {
+            "company": "Công ty Hyundai Alumium Vina",
+            "period": "11-2024 - Hiện tại",
+            "position": "Quality Control",
+            "description": "Kiểm xoát chất lượng hàng hoá trên dây chuyền sản xuất, lập báo cáo về các vấn đề liên quan."
+        }
+    ],
+    "contact": [
+        {
+            "type": "location",
+            "text": "Thái Nguyên, Việt Nam"
+        },
+        {
+            "type": "phone", 
+            "text": "+84 362 297 005"
+        },
+        {
+            "type": "email",
+            "text": "Concun185@gmail.com"
+        }
+    ],
+    "projects": [
+        {
+            "name": "Skills Matrix",
+            "image": "images/skillsmatrix.png"
+        },
+		{
+            "name": "Chứng chỉ đào tạo",
+            "image": "images/chungchi.png"
+        }
+    ],
+    "footerText": "© 2025 Vy Ngọc Định. Tất cả các quyền được bảo lưu."
+}
