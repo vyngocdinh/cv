@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>CV - Vy Ngọc Định</title>
+<link rel="icon" href="assets/favicon.ico" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-dark">
+<button id="theme-toggle" aria-label="Đổi theme" class="theme-btn">
+  <svg id="icon-sun" viewBox="0 0 24 24" width="20" height="20" class="icon hidden"><circle cx="12" cy="12" r="4"/></svg>
+  <svg id="icon-moon" viewBox="0 0 24 24" width="20" height="20" class="icon"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+</button>
+
+<main class="container">
+  <aside class="card profile">
+    <div class="avatar neon-border">
+      <!-- avatar placeholder -->
+      <img src="assets/images/avatar.png" alt="Ảnh đại diện" />
+    </div>
+    <h1 id="name">Vy Ngọc Định</h1>
+    <h2 id="title">Quality Control PQC</h2>
+    <p id="intro" class="intro"></p>
+    <div class="contact neon-border" id="contact"></div>
+  </aside>
+
+  <section class="card details">
+    <section class="section neon-border">
+      <h3>Kỹ năng</h3>
+      <ul id="skills" class="chips"></ul>
+    </section>
+
+    <section class="section neon-border">
+      <h3>Kinh nghiệm</h3>
+      <div id="experience"></div>
+    </section>
+
+    <section class="section neon-border">
+      <h3>Thông tin khác</h3>
+      <div id="projects" class="projects"></div>
+    </section>
+  </section>
+</main>
+
+<footer class="footer">
+  <p id="footerText"></p>
+</footer>
+
+<script src="script.js"></script>
+<!-- Image Popup -->
+	<div id="image-popup" class="popup hidden">
+	  <div class="popup-content">
+		<button id="popup-close" class="close-btn">×</button>
+		<img id="popup-image" src="" alt="Ảnh phóng to" />
+	  </div>
+	</div>
+</body>
+</html>
