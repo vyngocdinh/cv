@@ -1,15 +1,15 @@
 {
     "name": "Vy Ngọc Định",
-    "title": "Quality Control PQC",
-    "intro": "Xin chào! Tôi là một người công nhân bình thường ngày làm đêm ngủ, cuối tháng nhận lương, không có gì đặc sắc:V ",
+    "title": "Quality Control-PQC",
+    "intro": "Xin chào!",
     "skills": [
-        "Java",
-        "HTML/CSS",
-        "PHP",
-        "Tin học văn phòng",
-        "Đọc, hiểu tiếng anh cơ bản",
+        "Java (1/10)",
+        "HTML/CSS (3/10)",
+        "PHP (1/10)",
+        "Tin học văn phòng (6/10)",
+        "Đọc, hiểu tiếng anh cơ bản (4/10)",
         "Có đam mê, và sự yêu thích với CNTT",
-		"Đọc hiểu bản vẽ kĩ thuật"
+		"Đọc hiểu bản vẽ kĩ thuật (7/10)"
     ],
     "experience": [
         {
@@ -30,7 +30,7 @@
         },
         {
             "type": "email",
-            "text": "Concun185@gmail.com"
+            "text": "vndinh062005@gmail.com"
         }
     ],
     "projects": [
