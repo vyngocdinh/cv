@@ -32,6 +32,15 @@
             "type": "email",
             "text": "vndinh062005@gmail.com"
         }
+    ],"info": [
+        {
+            "type": "EducationLevel",
+            "text": "Tốt nghiệp THPT"
+        },
+        {
+            "type": "DesiredJobPosition",
+            "text": "Nhân viên"
+        }
     ],
     "projects": [
         {
