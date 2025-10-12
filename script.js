@@ -26,14 +26,46 @@ fetch('info.json?v=' + Date.now()).then(r=>r.json()).then(data=>{
   document.getElementById('footerText').innerText = data.footerText;
 
   // contact
-  const contactEl = document.getElementById('contact');
-  data.contact.forEach(c=>{
-    const d = document.createElement('div');
-    d.className='contact-item';
-    d.innerText = c.text;
-    contactEl.appendChild(d);
-  });
-
+	const contactEl = document.getElementById('contact');
+	data.contact.forEach(c => {
+		const d = document.createElement('div');
+		d.className = 'contact-item';
+		
+		// Tạo phần type in đậm
+		const typeSpan = document.createElement('span');
+		typeSpan.innerHTML = `<strong>${c.type}</strong>: `;
+		
+		// Tạo phần text
+		const textSpan = document.createElement('span');
+		textSpan.textContent = c.text;
+		
+		// Thêm cả hai vào div
+		d.appendChild(typeSpan);
+		d.appendChild(textSpan);
+		
+		contactEl.appendChild(d);
+	});
+	
+  // info
+	const infoEl = document.getElementById('info');
+	data.info.forEach(c => {
+		const d = document.createElement('div');
+		d.className = 'info-item';
+		
+		// Tạo phần type in đậm
+		const typeSpan = document.createElement('span');
+		typeSpan.innerHTML = `<strong>${c.type}</strong>: `;
+		
+		// Tạo phần text
+		const textSpan = document.createElement('span');
+		textSpan.textContent = c.text;
+		
+		// Thêm cả hai vào div
+		d.appendChild(typeSpan);
+		d.appendChild(textSpan);
+		
+		infoEl.appendChild(d);
+	});
   // skills
   const skills = document.getElementById('skills');
   data.skills.forEach(s=>{
