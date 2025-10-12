@@ -21,24 +21,25 @@
     ],
     "contact": [
         {
-            "type": "location",
+            "type": "Location",
             "text": "Thái Nguyên, Việt Nam"
         },
         {
-            "type": "phone",
+            "type": "Phone",
             "text": "+84 362 297 005"
         },
         {
-            "type": "email",
+            "type": "Email",
             "text": "vndinh062005@gmail.com"
         }
-    ],"info": [
+    ],
+	"info": [
         {
-            "type": "EducationLevel",
+            "type": "Education Level",
             "text": "Tốt nghiệp THPT"
         },
         {
-            "type": "DesiredJobPosition",
+            "type": "Desired Job Position",
             "text": "Nhân viên"
         }
     ],
